@@ -1,0 +1,6 @@
+@HBentoProject_HostAddress = http://localhost:5110
+
+GET {{HBentoProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
